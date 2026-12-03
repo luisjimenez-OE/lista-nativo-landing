@@ -4,6 +4,15 @@
 (function () {
   'use strict';
 
+  // ---------- conecta con el video ----------
+  // El link de cada video puede traer la palabra que la persona comentó: ?palabra=NATIVO (o utm_term=NATIVO).
+  var eyebrow = document.querySelector('[data-eyebrow-text]');
+  if (eyebrow && window.URLSearchParams) {
+    var params = new URLSearchParams(window.location.search);
+    var word = (params.get('palabra') || params.get('utm_term') || '').replace(/[^0-9A-Za-zÁÉÍÓÚÜÑáéíóúüñ ]/g, '').trim().slice(0, 20);
+    if (word) eyebrow.textContent = 'Comentaste «' + word.toUpperCase() + '» · Aquí está tu lista';
+  }
+
   // ---------- aviso de cookies ----------
   var cookie = document.querySelector('[data-cookie]');
   if (cookie) {
@@ -68,6 +77,7 @@
       step2.hidden = step !== 2;
       back.hidden = step !== 2;
       label.textContent = 'Paso ' + step + ' de 2';
+      form.classList.toggle('is-step2', step === 2);
       bar2.classList.toggle('on', step === 2);
       var focusTarget = step === 2 ? form.querySelector('input[name="isForMe"]:checked') : document.getElementById('nombre');
       if (focusTarget) focusTarget.focus({ preventScroll: true });

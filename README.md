@@ -11,6 +11,8 @@ Maqueta navegable en HTML de la landing **«100 palabras y frases para sonar com
 
 Entra a la [demo en línea](https://luisjimenez-oe.github.io/lista-nativo-landing/) o abre `index.html` en el navegador. No necesita servidor ni instalación.
 
+**Link de cada video.** La etiqueta del hero conecta con el video de donde viene la persona. Sin parámetros dice «La lista del video, gratis». Si el link trae la palabra que la persona comentó, la muestra: por ejemplo, [`?palabra=nativo`](https://luisjimenez-oe.github.io/lista-nativo-landing/?palabra=nativo) muestra «Comentaste «NATIVO» · Aquí está tu lista». También lee `utm_term`, así que sirve el UTM de palabra clave de cada video.
+
 | Archivo | Qué es |
 |---|---|
 | `index.html` | La landing. Es responsive: se adapta del teléfono al escritorio (corte en 1024 px). |
