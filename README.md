@@ -38,7 +38,7 @@ Abre `index.html` en el navegador. No necesita servidor ni instalación.
 - Todos los botones con degradado naranja, 56 px de alto, flecha y sombra.
 
 **UI/UX**
-1. Titular sin la barra («palabras y frases») y texto de apertura más corto.
+1. Titular sin la barra («palabras y frases»), más chico (38 px en escritorio) y texto de apertura más corto. El formulario completo entra en la primera pantalla de 1440 × 900: Nombre y Apellido en una fila, Celular y Correo en otra, y «Paso 1 de 2» junto al título del formulario.
 2. Los tres avisos obligatorios juntos en el formulario: lista gratis, oferta especial y llamada del asesor.
 3. Hero con recursos de los heroes de Core: fondo OE Blue, etiqueta «Descarga gratis», aro naranja detrás de Andrés, flecha verde hacia el formulario, maqueta del PDF con sello «GRATIS · EN PDF» y tarjeta «Qué incluye».
 4. «¿Qué pasa después?» como recorrido de 3 pasos con un botón al final.
@@ -54,6 +54,6 @@ Abre `index.html` en el navegador. No necesita servidor ni instalación.
 
 - **Legal:** el consentimiento ahora nombra el botón real: «Al pulsar «Quiero mi lista»…» en el paso 1 y «Al pulsar «Recibir mi lista»…» en el paso 2. Antes decía «Continuar». Legal tiene que aprobar ese cambio.
 - **Marketing:** aprobar los textos nuevos (pasos, «Así de simple», «Lo que vas a recibir», «Qué incluye», llamado final). Ninguno incluye cifras de la oferta.
-- **Foto de Andrés:** el recorte sale de la imagen del sitio (385 px de ancho). Para producción hace falta el original en alta resolución.
+- **Foto de Andrés:** el recorte sale de la versión 2x que ya usa el sitio (770 × 871 px, sin IA). En escritorio se muestra a casi el doble de densidad, así que se ve nítida también en pantallas retina. Si se quiere usar más grande, pedir el original a Marca.
 - **Ingeniería:** la plantilla del sitio usa Wix Madefor; el cambio a Poppins e Inter, el selector de país, la barra fija y el paso 2 dependen de componentes compartidos.
 - **Contraste:** el texto blanco sobre el naranja de los botones sigue el estilo de los heroes de Core, pero está por debajo de 4.5:1. Conviene validarlo con accesibilidad.
